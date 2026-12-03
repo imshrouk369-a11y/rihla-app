@@ -1,0 +1,6 @@
+{
+  "appId": "com.rihla.alhayat",
+  "appName": "رحلة الحياة",
+  "webDir": "www",
+  "android": { "backgroundColor": "#F3F7EF" }
+}

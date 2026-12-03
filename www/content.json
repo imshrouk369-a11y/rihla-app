@@ -1,0 +1,1830 @@
+{
+ "version": "2026-12-02",
+ "note": "محتوى «معرفتي». حدّث version عند أي تعديل. Knowledge content; bump version on every change.",
+ "items": [
+  {
+   "ref": "stage-0",
+   "lang": "ar",
+   "type": "stage",
+   "title": "العقل",
+   "stage": 0,
+   "dim": null,
+   "mins": 3,
+   "date": "2026-10-01",
+   "summary": "الأفكار والمعتقدات حول الهدف تحدد ما يبدو ممكنًا. هذه المرحلة تكشف الأفكار الداعمة والمعيقة، والمعرفة المطلوبة للتقدم.",
+   "sections": [
+    {
+     "h": "لماذا هي مهمة؟",
+     "p": "الأفكار تسبق الأفعال؛ فكرة «لن أنجح» وحدها قد توقف أفضل خطة."
+    },
+    {
+     "h": "علامات الحاجة إليها",
+     "list": [
+      "تكرار جملة «لا أستطيع» أو «ليس الآن»",
+      "نقص المعلومات عن طريقة تحقيق الهدف",
+      "الشعور بأن الهدف بعيد جدًا"
+     ]
+    },
+    {
+     "h": "مثال عملي",
+     "p": "هدف الادخار: فكرة «الراتب لا يكفي» تتحول إلى «يمكن البدء بمبلغ صغير ثابت».",
+     "style": "example"
+    },
+    {
+     "style": "note",
+     "p": "💡 الفكرة الأساسية: الفكرة ليست حقيقة ثابتة؛ يمكن اختبارها وتغييرها."
+    },
+    {
+     "h": "⚡ تمرين سريع",
+     "p": "كتابة فكرة معيقة واحدة، ثم إعادة صياغتها بصيغة داعمة وواقعية.",
+     "style": "tool"
+    }
+   ]
+  },
+  {
+   "ref": "stage-0",
+   "lang": "en",
+   "type": "stage",
+   "title": "Mind",
+   "stage": 0,
+   "dim": null,
+   "mins": 3,
+   "date": "2026-10-01",
+   "summary": "Your thoughts and beliefs about a goal decide what seems possible. This stage uncovers the thoughts that help or hold you back, and the knowledge you need.",
+   "sections": [
+    {
+     "h": "Why it matters",
+     "p": "Thoughts come before actions; the thought \"I won't make it\" alone can stop the best plan."
+    },
+    {
+     "h": "Signs you need it",
+     "list": [
+      "Repeating \"I can't\" or \"not now\"",
+      "Not knowing how to reach the goal",
+      "Feeling the goal is very far away"
+     ]
+    },
+    {
+     "h": "Example",
+     "p": "Saving goal: \"my salary isn't enough\" becomes \"I can start with a small fixed amount\".",
+     "style": "example"
+    },
+    {
+     "style": "note",
+     "p": "💡 Key idea: A thought is not a fixed fact; it can be tested and changed."
+    },
+    {
+     "h": "⚡ Quick exercise",
+     "p": "Write one limiting thought, then rewrite it in a supportive, realistic way.",
+     "style": "tool"
+    }
+   ]
+  },
+  {
+   "ref": "stage-1",
+   "lang": "ar",
+   "type": "stage",
+   "title": "الروح",
+   "stage": 1,
+   "dim": null,
+   "mins": 3,
+   "date": "2026-10-01",
+   "summary": "الاستعانة بالله، والتوكل، والدعاء، وربط الهدف بمعنى أكبر من الذات.",
+   "sections": [
+    {
+     "h": "لماذا هي مهمة؟",
+     "p": "المعنى يمنح الصبر حين يضعف الحماس، والاستعانة بالله تخفف ثقل القلق من النتائج."
+    },
+    {
+     "h": "علامات الحاجة إليها",
+     "list": [
+      "الهدف يبدو مهمة جافة بلا معنى",
+      "القلق الزائد من النتيجة",
+      "فقدان الدافع بعد البداية"
+     ]
+    },
+    {
+     "h": "مثال عملي",
+     "p": "هدف الرياضة: نية الحفاظ على الصحة كأمانة، ودعاء قبل الخروج للمشي.",
+     "style": "example"
+    },
+    {
+     "style": "note",
+     "p": "💡 الفكرة الأساسية: النية الواضحة تحوّل الهدف من مهمة إلى معنى."
+    },
+    {
+     "h": "⚡ تمرين سريع",
+     "p": "كتابة نية واضحة للهدف في جملة أو جملتين.",
+     "style": "tool"
+    }
+   ]
+  },
+  {
+   "ref": "stage-1",
+   "lang": "en",
+   "type": "stage",
+   "title": "Spirit",
+   "stage": 1,
+   "dim": null,
+   "mins": 3,
+   "date": "2026-10-01",
+   "summary": "Seeking God's help, trusting Him, making du'a, and linking the goal to a meaning bigger than yourself.",
+   "sections": [
+    {
+     "h": "Why it matters",
+     "p": "Meaning gives patience when enthusiasm fades, and seeking God's help lightens worry about results."
+    },
+    {
+     "h": "Signs you need it",
+     "list": [
+      "The goal feels like a dry task",
+      "Too much worry about the outcome",
+      "Losing motivation after starting"
+     ]
+    },
+    {
+     "h": "Example",
+     "p": "Exercise goal: the intention of caring for health as a trust, and a du'a before going for a walk.",
+     "style": "example"
+    },
+    {
+     "style": "note",
+     "p": "💡 Key idea: A clear intention turns a goal from a task into a meaning."
+    },
+    {
+     "h": "⚡ Quick exercise",
+     "p": "Write a clear intention for the goal in one or two sentences.",
+     "style": "tool"
+    }
+   ]
+  },
+  {
+   "ref": "stage-2",
+   "lang": "ar",
+   "type": "stage",
+   "title": "النفس",
+   "stage": 2,
+   "dim": null,
+   "mins": 3,
+   "date": "2026-10-01",
+   "summary": "النفس هي منظومة القيم والصورة التي نريد أن نكونها. حين يتوافق الهدف مع القيم يصبح الالتزام أسهل وأصدق.",
+   "sections": [
+    {
+     "h": "لماذا هي مهمة؟",
+     "p": "الهدف المتوافق مع القيم يُلتزم به دون صراع داخلي."
+    },
+    {
+     "h": "علامات الحاجة إليها",
+     "list": [
+      "تأجيل الهدف رغم أهميته",
+      "الشعور بأن الهدف «مفروض» من الخارج",
+      "تعارض الهدف مع أولويات أخرى"
+     ]
+    },
+    {
+     "h": "مثال عملي",
+     "p": "هدف التعلّم مرتبط بقيمة «النمو»، وجملة الهوية: «أنا شخص يتعلم كل يوم».",
+     "style": "example"
+    },
+    {
+     "style": "note",
+     "p": "💡 الفكرة الأساسية: السؤال الأقوى: من الشخص الذي يحقق هذا الهدف بسهولة؟"
+    },
+    {
+     "h": "⚡ تمرين سريع",
+     "p": "جملة هوية: «أنا شخص ___» تعبّر عن القيمة التي يحتاجها الهدف.",
+     "style": "tool"
+    }
+   ]
+  },
+  {
+   "ref": "stage-2",
+   "lang": "en",
+   "type": "stage",
+   "title": "Self",
+   "stage": 2,
+   "dim": null,
+   "mins": 3,
+   "date": "2026-10-01",
+   "summary": "The self is your system of values and the person you want to be. When a goal fits your values, commitment becomes easier and more honest.",
+   "sections": [
+    {
+     "h": "Why it matters",
+     "p": "A goal that fits your values is kept without inner conflict."
+    },
+    {
+     "h": "Signs you need it",
+     "list": [
+      "Putting the goal off despite its importance",
+      "Feeling the goal is imposed from outside",
+      "The goal clashing with other priorities"
+     ]
+    },
+    {
+     "h": "Example",
+     "p": "A learning goal linked to \"growth\", with the identity sentence \"I am someone who learns every day\".",
+     "style": "example"
+    },
+    {
+     "style": "note",
+     "p": "💡 Key idea: The strongest question: who is the person who reaches this goal with ease?"
+    },
+    {
+     "h": "⚡ Quick exercise",
+     "p": "An identity sentence: \"I am someone who ___\" expressing the value your goal needs.",
+     "style": "tool"
+    }
+   ]
+  },
+  {
+   "ref": "stage-3",
+   "lang": "ar",
+   "type": "stage",
+   "title": "المشاعر",
+   "stage": 3,
+   "dim": null,
+   "mins": 3,
+   "date": "2026-10-01",
+   "summary": "كل هدف تصاحبه مشاعر: حماس، وخوف، وتردد. تسمية هذه المشاعر وفهمها يقلل من سيطرتها.",
+   "sections": [
+    {
+     "h": "لماذا هي مهمة؟",
+     "p": "المشاعر غير المفهومة تتحول إلى مقاومة وتأجيل."
+    },
+    {
+     "h": "علامات الحاجة إليها",
+     "list": [
+      "التأجيل المتكرر دون سبب واضح",
+      "التوتر عند التفكير في الهدف",
+      "الحماس الشديد ثم التوقف المفاجئ"
+     ]
+    },
+    {
+     "h": "مثال عملي",
+     "p": "خوف من الفشل في هدف مهني يُسمّى بوضوح، مع خطة: «إذا ظهر الخوف، أبدأ بخطوة 5 دقائق».",
+     "style": "example"
+    },
+    {
+     "style": "note",
+     "p": "💡 الفكرة الأساسية: الشعور الذي نسمّيه نستطيع التعامل معه."
+    },
+    {
+     "h": "⚡ تمرين سريع",
+     "p": "تسمية خوف واحد، وكتابة أسوأ احتمال وطريقة التعامل معه لو حدث.",
+     "style": "tool"
+    }
+   ]
+  },
+  {
+   "ref": "stage-3",
+   "lang": "en",
+   "type": "stage",
+   "title": "Emotions",
+   "stage": 3,
+   "dim": null,
+   "mins": 3,
+   "date": "2026-10-01",
+   "summary": "Every goal comes with feelings: excitement, fear and hesitation. Naming and understanding them reduces their grip.",
+   "sections": [
+    {
+     "h": "Why it matters",
+     "p": "Feelings we don't understand turn into resistance and putting things off."
+    },
+    {
+     "h": "Signs you need it",
+     "list": [
+      "Repeated delays with no clear reason",
+      "Tension when thinking about the goal",
+      "Strong enthusiasm, then a sudden stop"
+     ]
+    },
+    {
+     "h": "Example",
+     "p": "A fear of failing at a career goal is named clearly, with a plan: \"if the fear shows up, I start with a 5-minute step\".",
+     "style": "example"
+    },
+    {
+     "style": "note",
+     "p": "💡 Key idea: A feeling we can name is a feeling we can handle."
+    },
+    {
+     "h": "⚡ Quick exercise",
+     "p": "Name one fear, write the worst case and how you would handle it.",
+     "style": "tool"
+    }
+   ]
+  },
+  {
+   "ref": "stage-4",
+   "lang": "ar",
+   "type": "stage",
+   "title": "الجسد",
+   "stage": 4,
+   "dim": null,
+   "mins": 3,
+   "date": "2026-10-01",
+   "summary": "الجسد هو الأداة التي يتحقق بها الهدف. النوم والحركة والتغذية تؤثر مباشرة على الطاقة والتركيز.",
+   "sections": [
+    {
+     "h": "لماذا هي مهمة؟",
+     "p": "بلا طاقة لا تكفي الإرادة؛ النوم والحركة أساس أي تغيير."
+    },
+    {
+     "h": "علامات الحاجة إليها",
+     "list": [
+      "التعب الدائم",
+      "قلة النوم أو اضطرابه",
+      "ضعف التركيز في نهاية اليوم"
+     ]
+    },
+    {
+     "h": "مثال عملي",
+     "p": "هدف مالي: النوم مبكرًا يقلل الشراء الليلي العشوائي.",
+     "style": "example"
+    },
+    {
+     "style": "note",
+     "p": "💡 الفكرة الأساسية: الطاقة تُدار ولا تُستنزف."
+    },
+    {
+     "h": "⚡ تمرين سريع",
+     "p": "ملاحظة النوم والطاقة 3 أيام وكتابة الملاحظات.",
+     "style": "tool"
+    }
+   ]
+  },
+  {
+   "ref": "stage-4",
+   "lang": "en",
+   "type": "stage",
+   "title": "Body",
+   "stage": 4,
+   "dim": null,
+   "mins": 3,
+   "date": "2026-10-01",
+   "summary": "Your body is the tool you reach your goal with. Sleep, movement and food directly affect energy and focus.",
+   "sections": [
+    {
+     "h": "Why it matters",
+     "p": "Without energy, willpower isn't enough; sleep and movement underpin any change."
+    },
+    {
+     "h": "Signs you need it",
+     "list": [
+      "Constant tiredness",
+      "Short or broken sleep",
+      "Poor focus at the end of the day"
+     ]
+    },
+    {
+     "h": "Example",
+     "p": "A money goal: going to bed earlier cuts random late-night shopping.",
+     "style": "example"
+    },
+    {
+     "style": "note",
+     "p": "💡 Key idea: Energy is managed, not drained."
+    },
+    {
+     "h": "⚡ Quick exercise",
+     "p": "Track your sleep and energy for 3 days and note what you see.",
+     "style": "tool"
+    }
+   ]
+  },
+  {
+   "ref": "stage-5",
+   "lang": "ar",
+   "type": "stage",
+   "title": "السلوك",
+   "stage": 5,
+   "dim": null,
+   "mins": 3,
+   "date": "2026-10-01",
+   "summary": "هنا تتحول الرغبة إلى فعل: خطوات صغيرة جدًا، مرتبطة بعادة موجودة، تتكرر حتى تصبح جزءًا من اليوم.",
+   "sections": [
+    {
+     "h": "لماذا هي مهمة؟",
+     "p": "السلوك المتكرر هو ما يصنع النتائج، وليس الحماس المؤقت."
+    },
+    {
+     "h": "علامات الحاجة إليها",
+     "list": [
+      "خطط كثيرة وتنفيذ قليل",
+      "البدء بخطوات كبيرة ثم التوقف",
+      "غياب وقت ثابت للهدف"
+     ]
+    },
+    {
+     "h": "مثال عملي",
+     "p": "«بعد صلاة العشاء أقرأ 10 دقائق» بدل «سأقرأ أكثر».",
+     "style": "example"
+    },
+    {
+     "style": "note",
+     "p": "💡 الفكرة الأساسية: خطوة صغيرة تتكرر أقوى من خطوة كبيرة تتوقف."
+    },
+    {
+     "h": "⚡ تمرين سريع",
+     "p": "تصميم العادة: بعد ___ أقوم بـ ___ لمدة ___.",
+     "style": "tool"
+    }
+   ]
+  },
+  {
+   "ref": "stage-5",
+   "lang": "en",
+   "type": "stage",
+   "title": "Behaviour",
+   "stage": 5,
+   "dim": null,
+   "mins": 3,
+   "date": "2026-10-01",
+   "summary": "This is where wanting becomes doing: tiny steps, linked to an existing habit, repeated until they're part of your day.",
+   "sections": [
+    {
+     "h": "Why it matters",
+     "p": "Repeated behaviour produces results, not temporary enthusiasm."
+    },
+    {
+     "h": "Signs you need it",
+     "list": [
+      "Many plans, little doing",
+      "Starting big, then stopping",
+      "No fixed time for the goal"
+     ]
+    },
+    {
+     "h": "Example",
+     "p": "\"After Isha I read for 10 minutes\" instead of \"I'll read more\".",
+     "style": "example"
+    },
+    {
+     "style": "note",
+     "p": "💡 Key idea: A small step you repeat beats a big step you stop."
+    },
+    {
+     "h": "⚡ Quick exercise",
+     "p": "Design the habit: after ___ I will ___ for ___.",
+     "style": "tool"
+    }
+   ]
+  },
+  {
+   "ref": "stage-6",
+   "lang": "ar",
+   "type": "stage",
+   "title": "الواقع",
+   "stage": 6,
+   "dim": null,
+   "mins": 3,
+   "date": "2026-10-01",
+   "summary": "تهيئة العالم المحيط: الموارد، والأشخاص الداعمون، والبيئة، والفرص، حتى يصبح الهدف قابلًا للتحقق.",
+   "sections": [
+    {
+     "h": "لماذا هي مهمة؟",
+     "p": "البيئة المناسبة تجعل الخطوة الصحيحة هي الأسهل، وتقلل الاعتماد على قوة الإرادة."
+    },
+    {
+     "h": "علامات الحاجة إليها",
+     "list": [
+      "مشتتات كثيرة في المكان",
+      "غياب أشخاص داعمين",
+      "نقص الأدوات أو الموارد"
+     ]
+    },
+    {
+     "h": "مثال عملي",
+     "p": "هدف القراءة: كتاب بجانب السرير والهاتف خارج الغرفة.",
+     "style": "example"
+    },
+    {
+     "style": "note",
+     "p": "💡 الفكرة الأساسية: البيئة المناسبة تجعل الخطوة الصحيحة هي الأسهل."
+    },
+    {
+     "h": "⚡ تمرين سريع",
+     "p": "خريطة دعم: 3 أشخاص + 3 موارد + فرصة واحدة.",
+     "style": "tool"
+    }
+   ]
+  },
+  {
+   "ref": "stage-6",
+   "lang": "en",
+   "type": "stage",
+   "title": "Reality",
+   "stage": 6,
+   "dim": null,
+   "mins": 3,
+   "date": "2026-10-01",
+   "summary": "Preparing the world around you: resources, supportive people, environment and opportunities, so the goal becomes achievable.",
+   "sections": [
+    {
+     "h": "Why it matters",
+     "p": "The right environment makes the right step the easiest one and reduces reliance on willpower."
+    },
+    {
+     "h": "Signs you need it",
+     "list": [
+      "Lots of distractions around you",
+      "No supportive people",
+      "Missing tools or resources"
+     ]
+    },
+    {
+     "h": "Example",
+     "p": "A reading goal: a book by the bed and the phone outside the room.",
+     "style": "example"
+    },
+    {
+     "style": "note",
+     "p": "💡 Key idea: The right environment makes the right step the easiest one."
+    },
+    {
+     "h": "⚡ Quick exercise",
+     "p": "A support map: 3 people + 3 resources + 1 opportunity.",
+     "style": "tool"
+    }
+   ]
+  },
+  {
+   "ref": "tool-woop",
+   "lang": "ar",
+   "type": "tool",
+   "title": "تمرين WOOP",
+   "stage": 3,
+   "dim": null,
+   "mins": 3,
+   "date": "2026-10-05",
+   "summary": "تفاؤل واقعي يتغلب على العوائق: أمنية ← نتيجة ← عائق ← خطة.",
+   "sections": [
+    {
+     "h": "متى تُستخدم؟",
+     "p": "عند الحماس للهدف مع تعثر متكرر."
+    },
+    {
+     "h": "الخطوات",
+     "steps": [
+      "الأمنية: هدف واحد محدد",
+      "النتيجة: تخيّل أجمل ما سيحدث",
+      "العائق: الشعور أو العادة الداخلية التي تعيق",
+      "الخطة: إذا ظهر العائق، فسأقوم بـ..."
+     ]
+    },
+    {
+     "h": "مثال",
+     "p": "أمنية: المشي يوميًا. العائق: التعب بعد العمل. الخطة: إذا ظهر التعب، أمشي 5 دقائق فقط.",
+     "style": "example"
+    }
+   ],
+   "icon": "🌟",
+   "applyStage": 3
+  },
+  {
+   "ref": "tool-woop",
+   "lang": "en",
+   "type": "tool",
+   "title": "WOOP exercise",
+   "stage": 3,
+   "dim": null,
+   "mins": 3,
+   "date": "2026-10-05",
+   "summary": "Realistic optimism that beats obstacles: Wish → Outcome → Obstacle → Plan.",
+   "sections": [
+    {
+     "h": "When to use it",
+     "p": "When you're keen on a goal but keep stumbling."
+    },
+    {
+     "h": "Steps",
+     "steps": [
+      "Wish: one specific goal",
+      "Outcome: picture the best result",
+      "Obstacle: the inner feeling or habit in the way",
+      "Plan: if the obstacle shows up, I will…"
+     ]
+    },
+    {
+     "h": "Example",
+     "p": "Wish: walk daily. Obstacle: tiredness after work. Plan: if I'm tired, I walk just 5 minutes.",
+     "style": "example"
+    }
+   ],
+   "icon": "🌟",
+   "applyStage": 3
+  },
+  {
+   "ref": "tool-ifthen",
+   "lang": "ar",
+   "type": "tool",
+   "title": "خطة «إذا… فسأقوم بـ»",
+   "stage": 5,
+   "dim": null,
+   "mins": 3,
+   "date": "2026-10-05",
+   "summary": "قرار جاهز مسبقًا يربط الخطوة بموقف محدد.",
+   "sections": [
+    {
+     "h": "متى تُستخدم؟",
+     "p": "عند نسيان الخطوة أو تأجيلها."
+    },
+    {
+     "h": "الخطوات",
+     "steps": [
+      "اختيار موقف ثابت في اليوم (بعد الفطور، بعد الصلاة...)",
+      "ربط الخطوة به في جملة واحدة",
+      "إضافة الجملة إلى خطة المرحلة"
+     ]
+    },
+    {
+     "h": "مثال",
+     "p": "إذا انتهيت من العشاء، فسأكتب مصروفات اليوم.",
+     "style": "example"
+    }
+   ],
+   "icon": "🔗",
+   "applyStage": 5
+  },
+  {
+   "ref": "tool-ifthen",
+   "lang": "en",
+   "type": "tool",
+   "title": "\"If… then I will\" plan",
+   "stage": 5,
+   "dim": null,
+   "mins": 3,
+   "date": "2026-10-05",
+   "summary": "A decision made in advance that links a step to a specific moment.",
+   "sections": [
+    {
+     "h": "When to use it",
+     "p": "When you forget or postpone the step."
+    },
+    {
+     "h": "Steps",
+     "steps": [
+      "Pick a fixed moment in your day (after breakfast, after prayer…)",
+      "Link the step to it in one sentence",
+      "Add the sentence to the stage plan"
+     ]
+    },
+    {
+     "h": "Example",
+     "p": "If I finish dinner, then I will write down today's spending.",
+     "style": "example"
+    }
+   ],
+   "icon": "🔗",
+   "applyStage": 5
+  },
+  {
+   "ref": "tool-values",
+   "lang": "ar",
+   "type": "tool",
+   "title": "اكتشاف القيم",
+   "stage": 2,
+   "dim": null,
+   "mins": 3,
+   "date": "2026-10-05",
+   "summary": "لماذا يهم هذا الهدف حقًا؟",
+   "sections": [
+    {
+     "h": "متى تُستخدم؟",
+     "p": "عند الشعور بأن الهدف بلا روح أو مفروض."
+    },
+    {
+     "h": "الخطوات",
+     "steps": [
+      "اختيار أهم 3 قيم",
+      "ربط الهدف بقيمة واحدة منها",
+      "كتابة جملة هوية: «أنا شخص ___»"
+     ]
+    },
+    {
+     "h": "مثال",
+     "p": "قيمة «الأسرة» ← هدف الادخار ← «أنا شخص يحمي أمان أسرته».",
+     "style": "example"
+    }
+   ],
+   "icon": "💎",
+   "applyStage": 2
+  },
+  {
+   "ref": "tool-values",
+   "lang": "en",
+   "type": "tool",
+   "title": "Discover your values",
+   "stage": 2,
+   "dim": null,
+   "mins": 3,
+   "date": "2026-10-05",
+   "summary": "Why does this goal really matter?",
+   "sections": [
+    {
+     "h": "When to use it",
+     "p": "When the goal feels lifeless or imposed."
+    },
+    {
+     "h": "Steps",
+     "steps": [
+      "Choose your top 3 values",
+      "Link the goal to one of them",
+      "Write an identity sentence: \"I am someone who ___\""
+     ]
+    },
+    {
+     "h": "Example",
+     "p": "\"Family\" → saving goal → \"I am someone who protects my family's security\".",
+     "style": "example"
+    }
+   ],
+   "icon": "💎",
+   "applyStage": 2
+  },
+  {
+   "ref": "tool-shrink",
+   "lang": "ar",
+   "type": "tool",
+   "title": "تصغير الخطوة",
+   "stage": null,
+   "dim": null,
+   "mins": 3,
+   "date": "2026-10-05",
+   "summary": "حين يصعب الالتزام، صغّر الخطوة بدل أن تتركها.",
+   "sections": [
+    {
+     "h": "متى تُستخدم؟",
+     "p": "عند انخفاض نسبة التنفيذ عن 50%."
+    },
+    {
+     "h": "الخطوات",
+     "steps": [
+      "اختيار الخطوة الأقل تنفيذًا",
+      "تقليلها لنصف حجمها أو مدتها",
+      "الالتزام بالنسخة الصغيرة أسبوعًا"
+     ]
+    },
+    {
+     "h": "مثال",
+     "p": "من «30 دقيقة مشي» إلى «10 دقائق مشي».",
+     "style": "example"
+    }
+   ],
+   "icon": "🪜",
+   "applyStage": null
+  },
+  {
+   "ref": "tool-shrink",
+   "lang": "en",
+   "type": "tool",
+   "title": "Shrink the step",
+   "stage": null,
+   "dim": null,
+   "mins": 3,
+   "date": "2026-10-05",
+   "summary": "When commitment is hard, shrink the step instead of dropping it.",
+   "sections": [
+    {
+     "h": "When to use it",
+     "p": "When execution falls below 50%."
+    },
+    {
+     "h": "Steps",
+     "steps": [
+      "Pick the step you do least",
+      "Cut it to half its size or length",
+      "Stick with the small version for a week"
+     ]
+    },
+    {
+     "h": "Example",
+     "p": "From \"30-minute walk\" to \"10-minute walk\".",
+     "style": "example"
+    }
+   ],
+   "icon": "🪜",
+   "applyStage": null
+  },
+  {
+   "ref": "tool-support",
+   "lang": "ar",
+   "type": "tool",
+   "title": "خريطة الدعم",
+   "stage": 6,
+   "dim": null,
+   "mins": 3,
+   "date": "2026-10-05",
+   "summary": "من وما الذي يساعد؟",
+   "sections": [
+    {
+     "h": "متى تُستخدم؟",
+     "p": "عند الشعور بالوحدة في الطريق أو نقص الموارد."
+    },
+    {
+     "h": "الخطوات",
+     "steps": [
+      "3 أشخاص يمكن أن يدعموا",
+      "3 موارد متاحة (وقت، مال، أدوات)",
+      "فرصة واحدة يمكن استغلالها"
+     ]
+    },
+    {
+     "h": "مثال",
+     "p": "صديق يشارك المشي، تطبيق خطوات، حديقة قريبة.",
+     "style": "example"
+    }
+   ],
+   "icon": "🗺️",
+   "applyStage": 6
+  },
+  {
+   "ref": "tool-support",
+   "lang": "en",
+   "type": "tool",
+   "title": "Support map",
+   "stage": 6,
+   "dim": null,
+   "mins": 3,
+   "date": "2026-10-05",
+   "summary": "Who and what can help?",
+   "sections": [
+    {
+     "h": "When to use it",
+     "p": "When you feel alone on the way or short of resources."
+    },
+    {
+     "h": "Steps",
+     "steps": [
+      "3 people who could support you",
+      "3 available resources (time, money, tools)",
+      "1 opportunity to use"
+     ]
+    },
+    {
+     "h": "Example",
+     "p": "A friend to walk with, a step-counter app, a nearby park.",
+     "style": "example"
+    }
+   ],
+   "icon": "🗺️",
+   "applyStage": 6
+  },
+  {
+   "ref": "fact-habit",
+   "lang": "ar",
+   "type": "fact",
+   "title": "العادة تحتاج وقتًا",
+   "stage": 5,
+   "dim": null,
+   "mins": 1,
+   "date": "2026-10-10",
+   "summary": "دراسة شهيرة وجدت أن الوسيط نحو 66 يومًا، ومراجعة علمية (2024) وجدت أن تكوين العادة الصحية يستغرق غالبًا شهرين أو أكثر، ويختلف كثيرًا بين الناس.",
+   "sections": [
+    {
+     "h": "المصدر",
+     "p": "Lally وزملاؤها (2010)؛ ومراجعة منهجية لدراسات تكوين العادات الصحية منشورة عام 2024."
+    }
+   ],
+   "icon": "⏳"
+  },
+  {
+   "ref": "fact-habit",
+   "lang": "en",
+   "type": "fact",
+   "title": "Habits take time",
+   "stage": 5,
+   "dim": null,
+   "mins": 1,
+   "date": "2026-10-10",
+   "summary": "A well-known study found a median of about 66 days, and a 2024 review found healthy habits usually take two months or more, varying widely between people.",
+   "sections": [
+    {
+     "h": "Source",
+     "p": "Lally et al. (2010); a 2024 systematic review of health habit formation studies."
+    }
+   ],
+   "icon": "⏳"
+  },
+  {
+   "ref": "fact-miss",
+   "lang": "ar",
+   "type": "fact",
+   "title": "التعثر لا يلغي التقدم",
+   "stage": 5,
+   "dim": null,
+   "mins": 1,
+   "date": "2026-10-10",
+   "summary": "تفويت يوم واحد لم يؤثر كثيرًا على تكوين العادة في الدراسات؛ المهم ألا يتكرر الانقطاع.",
+   "sections": [
+    {
+     "h": "المصدر",
+     "p": "Lally وزملاؤها (2010)."
+    }
+   ],
+   "icon": "🌱"
+  },
+  {
+   "ref": "fact-miss",
+   "lang": "en",
+   "type": "fact",
+   "title": "A slip doesn't erase progress",
+   "stage": 5,
+   "dim": null,
+   "mins": 1,
+   "date": "2026-10-10",
+   "summary": "Missing a single day did not meaningfully affect habit formation in studies; what matters is not letting the break repeat.",
+   "sections": [
+    {
+     "h": "Source",
+     "p": "Lally et al. (2010)."
+    }
+   ],
+   "icon": "🌱"
+  },
+  {
+   "ref": "fact-fresh",
+   "lang": "ar",
+   "type": "fact",
+   "title": "البداية الجديدة",
+   "stage": null,
+   "dim": null,
+   "mins": 1,
+   "date": "2026-10-10",
+   "summary": "بدايات الأسابيع والشهور لحظات يزيد فيها إقبال الناس على أهدافهم؛ استخدمها للعودة بعد التوقف.",
+   "sections": [
+    {
+     "h": "المصدر",
+     "p": "Dai وMilkman وRiis (2014): «أثر البداية الجديدة»."
+    }
+   ],
+   "icon": "🌅"
+  },
+  {
+   "ref": "fact-fresh",
+   "lang": "en",
+   "type": "fact",
+   "title": "The fresh start",
+   "stage": null,
+   "dim": null,
+   "mins": 1,
+   "date": "2026-10-10",
+   "summary": "People turn to their goals more at the start of a week or month; use these moments to come back after a break.",
+   "sections": [
+    {
+     "h": "Source",
+     "p": "Dai, Milkman & Riis (2014), \"The Fresh Start Effect\"."
+    }
+   ],
+   "icon": "🌅"
+  },
+  {
+   "ref": "fact-env",
+   "lang": "ar",
+   "type": "fact",
+   "title": "البيئة أقوى من الإرادة",
+   "stage": 6,
+   "dim": null,
+   "mins": 1,
+   "date": "2026-10-10",
+   "summary": "تسهيل الخطوة الصحيحة وتصعيب الخاطئة يغني عن مقاومة يومية.",
+   "sections": [
+    {
+     "h": "المصدر",
+     "p": "أبحاث تصميم السلوك والعادات."
+    }
+   ],
+   "icon": "🏡"
+  },
+  {
+   "ref": "fact-env",
+   "lang": "en",
+   "type": "fact",
+   "title": "Environment beats willpower",
+   "stage": 6,
+   "dim": null,
+   "mins": 1,
+   "date": "2026-10-10",
+   "summary": "Making the right step easy and the wrong one harder saves you a daily fight.",
+   "sections": [
+    {
+     "h": "Source",
+     "p": "Research on behaviour design and habits."
+    }
+   ],
+   "icon": "🏡"
+  },
+  {
+   "ref": "fact-plan",
+   "lang": "ar",
+   "type": "fact",
+   "title": "التحديد يصنع الالتزام",
+   "stage": 5,
+   "dim": null,
+   "mins": 1,
+   "date": "2026-10-10",
+   "summary": "تحديد متى وأين تُنفذ الخطوة («إذا… فسأقوم بـ») يرفع احتمال تنفيذها بوضوح في عشرات الدراسات.",
+   "sections": [
+    {
+     "h": "المصدر",
+     "p": "تحليل Gollwitzer وSheeran (2006) لـ 94 دراسة."
+    }
+   ],
+   "icon": "📝"
+  },
+  {
+   "ref": "fact-plan",
+   "lang": "en",
+   "type": "fact",
+   "title": "Being specific builds commitment",
+   "stage": 5,
+   "dim": null,
+   "mins": 1,
+   "date": "2026-10-10",
+   "summary": "Deciding when and where you'll act (\"if… then I will\") clearly raises the chance of following through across dozens of studies.",
+   "sections": [
+    {
+     "h": "Source",
+     "p": "Gollwitzer & Sheeran (2006), a meta-analysis of 94 studies."
+    }
+   ],
+   "icon": "📝"
+  },
+  {
+   "ref": "tip-0",
+   "lang": "ar",
+   "type": "tip",
+   "title": "نصيحة",
+   "stage": null,
+   "dim": 0,
+   "mins": 1,
+   "date": "2026-10-01",
+   "summary": "البداية بتحسين النوم؛ فهو أساس الطاقة والتركيز.",
+   "sections": []
+  },
+  {
+   "ref": "tip-0",
+   "lang": "en",
+   "type": "tip",
+   "title": "Tip",
+   "stage": null,
+   "dim": 0,
+   "mins": 1,
+   "date": "2026-10-01",
+   "summary": "Start by improving your sleep; it is the base of energy and focus.",
+   "sections": []
+  },
+  {
+   "ref": "tip-1",
+   "lang": "ar",
+   "type": "tip",
+   "title": "نصيحة",
+   "stage": null,
+   "dim": 1,
+   "mins": 1,
+   "date": "2026-10-01",
+   "summary": "10 دقائق يوميًا بلا هاتف لملاحظة المشاعر وتسميتها.",
+   "sections": []
+  },
+  {
+   "ref": "tip-1",
+   "lang": "en",
+   "type": "tip",
+   "title": "Tip",
+   "stage": null,
+   "dim": 1,
+   "mins": 1,
+   "date": "2026-10-01",
+   "summary": "10 phone-free minutes a day to notice and name your feelings.",
+   "sections": []
+  },
+  {
+   "ref": "tip-2",
+   "lang": "ar",
+   "type": "tip",
+   "title": "نصيحة",
+   "stage": null,
+   "dim": 2,
+   "mins": 1,
+   "date": "2026-10-01",
+   "summary": "مهارة واحدة يطلبها سوق العمل، و20 دقيقة تعلّم يوميًا.",
+   "sections": []
+  },
+  {
+   "ref": "tip-2",
+   "lang": "en",
+   "type": "tip",
+   "title": "Tip",
+   "stage": null,
+   "dim": 2,
+   "mins": 1,
+   "date": "2026-10-01",
+   "summary": "One skill the job market wants, and 20 minutes of learning a day.",
+   "sections": []
+  },
+  {
+   "ref": "tip-3",
+   "lang": "ar",
+   "type": "tip",
+   "title": "نصيحة",
+   "stage": null,
+   "dim": 3,
+   "mins": 1,
+   "date": "2026-10-01",
+   "summary": "تسجيل المصروفات أسبوعًا واحدًا فقط؛ الوعي يسبق التغيير.",
+   "sections": []
+  },
+  {
+   "ref": "tip-3",
+   "lang": "en",
+   "type": "tip",
+   "title": "Tip",
+   "stage": null,
+   "dim": 3,
+   "mins": 1,
+   "date": "2026-10-01",
+   "summary": "Track your spending for just one week; awareness comes before change.",
+   "sections": []
+  },
+  {
+   "ref": "tip-4",
+   "lang": "ar",
+   "type": "tip",
+   "title": "نصيحة",
+   "stage": null,
+   "dim": 4,
+   "mins": 1,
+   "date": "2026-10-01",
+   "summary": "موعد عائلي أسبوعي ثابت لا يُلغى.",
+   "sections": []
+  },
+  {
+   "ref": "tip-4",
+   "lang": "en",
+   "type": "tip",
+   "title": "Tip",
+   "stage": null,
+   "dim": 4,
+   "mins": 1,
+   "date": "2026-10-01",
+   "summary": "A fixed weekly family time that never gets cancelled.",
+   "sections": []
+  },
+  {
+   "ref": "tip-5",
+   "lang": "ar",
+   "type": "tip",
+   "title": "نصيحة",
+   "stage": null,
+   "dim": 5,
+   "mins": 1,
+   "date": "2026-10-01",
+   "summary": "لحظة ثابتة يوميًا للذكر أو التأمل في المعنى.",
+   "sections": []
+  },
+  {
+   "ref": "tip-5",
+   "lang": "en",
+   "type": "tip",
+   "title": "Tip",
+   "stage": null,
+   "dim": 5,
+   "mins": 1,
+   "date": "2026-10-01",
+   "summary": "A fixed daily moment for dhikr or reflecting on meaning.",
+   "sections": []
+  },
+  {
+   "ref": "tip-6",
+   "lang": "ar",
+   "type": "tip",
+   "title": "نصيحة",
+   "stage": null,
+   "dim": 6,
+   "mins": 1,
+   "date": "2026-10-01",
+   "summary": "سؤال يثير الفضول، وشيء جديد يُتعلّم عنه كل يوم.",
+   "sections": []
+  },
+  {
+   "ref": "tip-6",
+   "lang": "en",
+   "type": "tip",
+   "title": "Tip",
+   "stage": null,
+   "dim": 6,
+   "mins": 1,
+   "date": "2026-10-01",
+   "summary": "One question that sparks curiosity, and something new about it every day.",
+   "sections": []
+  },
+  {
+   "ref": "tip-7",
+   "lang": "ar",
+   "type": "tip",
+   "title": "نصيحة",
+   "stage": null,
+   "dim": 7,
+   "mins": 1,
+   "date": "2026-10-01",
+   "summary": "الراحة ليست ترفًا: تخطيط وقت ممتع كتخطيط العمل.",
+   "sections": []
+  },
+  {
+   "ref": "tip-7",
+   "lang": "en",
+   "type": "tip",
+   "title": "Tip",
+   "stage": null,
+   "dim": 7,
+   "mins": 1,
+   "date": "2026-10-01",
+   "summary": "Rest isn't a luxury: plan fun time the way you plan work.",
+   "sections": []
+  },
+  {
+   "ref": "a-wheel",
+   "lang": "ar",
+   "type": "article",
+   "title": "كيف تقرأ عجلة حياتك",
+   "stage": null,
+   "dim": null,
+   "mins": 3,
+   "date": "2026-10-15",
+   "summary": "عجلة الحياة أداة لرؤية التوازن بين جوانب الحياة الثمانية. الغاية ليست 10 في كل جانب، بل الانتباه للجوانب المهملة قبل أن تؤثر على الباقي.",
+   "sections": [
+    {
+     "h": "ابدأ بالأدنى",
+     "p": "الجانب الأقل تقييمًا غالبًا هو المكان الذي تصنع فيه خطوة صغيرة فرقًا كبيرًا."
+    },
+    {
+     "h": "راقب الاتجاه لا الرقم",
+     "p": "مقارنة التقييمات عبر الأسابيع أهم من أي تقييم منفرد. سجل العجلة في «تقاريري» يُظهر ذلك."
+    },
+    {
+     "h": "الصدق قبل الطموح",
+     "p": "تقييم صادق اليوم أفضل من تقييم مُجامِل لا يساعدك على التغيير."
+    }
+   ],
+   "icon": "🎡"
+  },
+  {
+   "ref": "a-wheel",
+   "lang": "en",
+   "type": "article",
+   "title": "How to read your Wheel of Life",
+   "stage": null,
+   "dim": null,
+   "mins": 3,
+   "date": "2026-10-15",
+   "summary": "The Wheel of Life shows the balance between eight areas of life. The aim isn't a 10 everywhere, but noticing neglected areas before they affect the rest.",
+   "sections": [
+    {
+     "h": "Start with the lowest",
+     "p": "Your lowest-rated area is often where a small step makes a big difference."
+    },
+    {
+     "h": "Watch the trend, not the number",
+     "p": "Comparing ratings over weeks matters more than any single rating. The wheel history in Reports shows this."
+    },
+    {
+     "h": "Honesty before ambition",
+     "p": "An honest rating today beats a flattering one that doesn't help you change."
+    }
+   ],
+   "icon": "🎡"
+  },
+  {
+   "ref": "a-seven",
+   "lang": "ar",
+   "type": "article",
+   "title": "لماذا 7 مراحل لكل هدف؟",
+   "stage": null,
+   "dim": null,
+   "mins": 3,
+   "date": "2026-10-15",
+   "summary": "الهدف لا يتحقق بالخطة وحدها. التغيير الحقيقي يبدأ من الأفكار والقيم والمشاعر والطاقة، ثم يظهر في السلوك والبيئة.",
+   "sections": [
+    {
+     "h": "من الداخل إلى الخارج",
+     "p": "العقل والروح والنفس والمشاعر تعالج «لماذا» و«ماذا يعيقني»، والجسد والسلوك والواقع تعالج «كيف» و«أين»."
+    },
+    {
+     "h": "نفس المراحل لكل هدف",
+     "p": "أيًا كان الهدف، تمر رحلته بالمحطات نفسها، فتتعلم الطريقة مرة وتطبقها على كل أهدافك."
+    }
+   ],
+   "icon": "🧭"
+  },
+  {
+   "ref": "a-seven",
+   "lang": "en",
+   "type": "article",
+   "title": "Why 7 stages for every goal?",
+   "stage": null,
+   "dim": null,
+   "mins": 3,
+   "date": "2026-10-15",
+   "summary": "A plan alone doesn't reach a goal. Real change starts with thoughts, values, feelings and energy, then shows up in behaviour and environment.",
+   "sections": [
+    {
+     "h": "From the inside out",
+     "p": "Mind, Spirit, Self and Emotions deal with \"why\" and \"what holds me back\"; Body, Behaviour and Reality deal with \"how\" and \"where\"."
+    },
+    {
+     "h": "The same stages for every goal",
+     "p": "Whatever the goal, its journey passes the same stations, so you learn the method once and use it for all your goals."
+    }
+   ],
+   "icon": "🧭"
+  },
+  {
+   "ref": "a-blind",
+   "lang": "ar",
+   "type": "article",
+   "title": "النقاط العمياء: ما لا نراه في أنفسنا",
+   "stage": null,
+   "dim": null,
+   "mins": 3,
+   "date": "2026-10-20",
+   "summary": "جوانب لا نراها في أنفسنا بوضوح. ملاحظة التراجعات الهادئة، والفجوة بين الخطة والتنفيذ، تكشف الكثير منها.",
+   "sections": [
+    {
+     "h": "التراجع الهادئ",
+     "p": "انخفاض درجتين في جانب خلال أسابيع قليلة نادرًا ما نلاحظه وهو يحدث."
+    },
+    {
+     "h": "الخطة مقابل التنفيذ",
+     "p": "حين تكون نسبة التنفيذ منخفضة باستمرار، فالمشكلة غالبًا في حجم الخطوة لا في الإرادة."
+    }
+   ],
+   "icon": "👁️"
+  },
+  {
+   "ref": "a-blind",
+   "lang": "en",
+   "type": "article",
+   "title": "Blind spots: what we don't see in ourselves",
+   "stage": null,
+   "dim": null,
+   "mins": 3,
+   "date": "2026-10-20",
+   "summary": "Parts of ourselves we don't see clearly. Noticing quiet declines and the gap between plan and execution reveals many of them.",
+   "sections": [
+    {
+     "h": "The quiet decline",
+     "p": "A two-point drop in an area over a few weeks is rarely noticed while it happens."
+    },
+    {
+     "h": "Plan vs execution",
+     "p": "When execution stays low, the issue is usually the size of the step, not willpower."
+    }
+   ],
+   "icon": "👁️"
+  },
+  {
+   "ref": "a-money-belief",
+   "lang": "ar",
+   "type": "article",
+   "title": "«الراتب لا يكفي»: كيف تختبر معتقدًا ماليًا",
+   "stage": 0,
+   "dim": 3,
+   "mins": 4,
+   "date": "2026-11-30",
+   "summary": "كثير من أفكارنا عن المال لم نختبرها قط. هذه طريقة بسيطة لتحويل المعتقد إلى تجربة صغيرة.",
+   "sections": [
+    {
+     "h": "اكتب المعتقد كما هو",
+     "p": "مثل: «لا أستطيع الادخار براتبي الحالي»."
+    },
+    {
+     "h": "حوّله إلى تجربة",
+     "p": "ادّخر مبلغًا صغيرًا جدًا لمدة شهر واحد، وراقب ما الذي تغيّر فعلًا في حياتك."
+    },
+    {
+     "h": "قيّم النتيجة",
+     "p": "إن لم يتأثر يومك، فالمعتقد كان أقوى من الواقع. ارفع المبلغ تدريجيًا.",
+     "style": "example"
+    }
+   ],
+   "icon": "💰"
+  },
+  {
+   "ref": "a-money-belief",
+   "lang": "en",
+   "type": "article",
+   "title": "\"My salary isn't enough\": testing a money belief",
+   "stage": 0,
+   "dim": 3,
+   "mins": 4,
+   "date": "2026-11-30",
+   "summary": "Many of our beliefs about money have never been tested. Here is a simple way to turn a belief into a small experiment.",
+   "sections": [
+    {
+     "h": "Write the belief as it is",
+     "p": "For example: \"I can't save on my current salary.\""
+    },
+    {
+     "h": "Turn it into an experiment",
+     "p": "Save a very small amount for one month and notice what actually changed in your life."
+    },
+    {
+     "h": "Review the result",
+     "p": "If your days didn't suffer, the belief was stronger than reality. Raise the amount gradually.",
+     "style": "example"
+    }
+   ],
+   "icon": "💰"
+  },
+  {
+   "ref": "a-sleep",
+   "lang": "ar",
+   "type": "article",
+   "title": "النوم أولًا: لماذا تبدأ الطاقة من الليل",
+   "stage": 4,
+   "dim": 0,
+   "mins": 4,
+   "date": "2026-11-28",
+   "summary": "التوصيات الصحية للبالغين 7 ساعات نوم أو أكثر ليلًا. قلة النوم تضعف التركيز وضبط النفس، فتصعب كل الأهداف الأخرى.",
+   "sections": [
+    {
+     "h": "موعد ثابت",
+     "p": "النوم والاستيقاظ في وقت متقارب يوميًا يساعد الجسم على الانتظام."
+    },
+    {
+     "h": "ساعة بلا شاشات",
+     "p": "إبعاد الهاتف قبل النوم بنصف ساعة إلى ساعة خطوة صغيرة بأثر كبير."
+    },
+    {
+     "h": "ابدأ بـ 15 دقيقة",
+     "p": "قدّم موعد نومك 15 دقيقة فقط هذا الأسبوع، ثم 15 أخرى.",
+     "style": "example"
+    }
+   ],
+   "icon": "🌙"
+  },
+  {
+   "ref": "a-sleep",
+   "lang": "en",
+   "type": "article",
+   "title": "Sleep first: why energy starts at night",
+   "stage": 4,
+   "dim": 0,
+   "mins": 4,
+   "date": "2026-11-28",
+   "summary": "Health guidance recommends 7 or more hours of sleep a night for adults. Too little sleep weakens focus and self-control, making every other goal harder.",
+   "sections": [
+    {
+     "h": "A steady schedule",
+     "p": "Going to bed and waking at similar times each day helps your body settle into a rhythm."
+    },
+    {
+     "h": "A screen-free hour",
+     "p": "Putting the phone away 30–60 minutes before bed is a small step with a big effect."
+    },
+    {
+     "h": "Start with 15 minutes",
+     "p": "Move your bedtime just 15 minutes earlier this week, then another 15.",
+     "style": "example"
+    }
+   ],
+   "icon": "🌙"
+  },
+  {
+   "ref": "a-name-feel",
+   "lang": "ar",
+   "type": "article",
+   "title": "سمِّ شعورك: خطوة صغيرة تهدّئ الكثير",
+   "stage": 3,
+   "dim": 1,
+   "mins": 3,
+   "date": "2026-12-01",
+   "summary": "تشير أبحاث «تسمية المشاعر» إلى أن وصف الشعور بالكلمات يخفف حدته. التسمية ليست ضعفًا، بل بداية التعامل معه.",
+   "sections": [
+    {
+     "h": "كلمة واحدة تكفي",
+     "p": "بدل «أنا متضايق»، جرّب كلمة أدق: قلق، محبَط، مُرهَق، خائف من الحكم."
+    },
+    {
+     "h": "اربطه بالهدف",
+     "p": "اسأل: متى يظهر هذا الشعور تحديدًا وأنا أعمل على هدفي؟"
+    },
+    {
+     "h": "تمرين المساء",
+     "p": "3 دقائق كل مساء: ماذا شعرت اليوم؟ وما الذي ساعدني؟",
+     "style": "tool"
+    }
+   ],
+   "icon": "💛"
+  },
+  {
+   "ref": "a-name-feel",
+   "lang": "en",
+   "type": "article",
+   "title": "Name your feeling: a small step that calms a lot",
+   "stage": 3,
+   "dim": 1,
+   "mins": 3,
+   "date": "2026-12-01",
+   "summary": "\"Affect labelling\" research suggests that putting a feeling into words softens its intensity. Naming it isn't weakness; it's where handling it begins.",
+   "sections": [
+    {
+     "h": "One word is enough",
+     "p": "Instead of \"I'm upset\", try something more precise: anxious, frustrated, drained, afraid of being judged."
+    },
+    {
+     "h": "Link it to the goal",
+     "p": "Ask: when exactly does this feeling show up while I work on my goal?"
+    },
+    {
+     "h": "Evening exercise",
+     "p": "3 minutes each evening: what did I feel today, and what helped?",
+     "style": "tool"
+    }
+   ],
+   "icon": "💛"
+  },
+  {
+   "ref": "a-habit",
+   "lang": "ar",
+   "type": "article",
+   "title": "كيف تصمم عادة لا تنساها",
+   "stage": 5,
+   "dim": null,
+   "mins": 4,
+   "date": "2026-11-10",
+   "summary": "العادة القوية تبدأ صغيرة جدًا وترتبط بشيء تفعله كل يوم أصلًا.",
+   "sections": [
+    {
+     "h": "اختر المرساة",
+     "p": "عادة موجودة: بعد القهوة، بعد الصلاة، بعد تنظيف الأسنان."
+    },
+    {
+     "h": "صغّر الخطوة",
+     "p": "نسخة تستغرق دقيقتين يصعب الاعتذار عنها."
+    },
+    {
+     "h": "اجعلها مرئية",
+     "p": "ضع ما تحتاجه أمام عينيك، وعلّم الخطوة في «متابعة اليوم»."
+    },
+    {
+     "h": "الصيغة",
+     "p": "بعد ___ أقوم بـ ___ لمدة ___.",
+     "style": "example"
+    }
+   ],
+   "icon": "🔁"
+  },
+  {
+   "ref": "a-habit",
+   "lang": "en",
+   "type": "article",
+   "title": "How to design a habit you won't forget",
+   "stage": 5,
+   "dim": null,
+   "mins": 4,
+   "date": "2026-11-10",
+   "summary": "A strong habit starts very small and is tied to something you already do every day.",
+   "sections": [
+    {
+     "h": "Choose an anchor",
+     "p": "An existing habit: after coffee, after prayer, after brushing your teeth."
+    },
+    {
+     "h": "Shrink the step",
+     "p": "A two-minute version that's hard to make excuses about."
+    },
+    {
+     "h": "Make it visible",
+     "p": "Keep what you need in sight, and tick the step in Today."
+    },
+    {
+     "h": "The formula",
+     "p": "After ___ I will ___ for ___.",
+     "style": "example"
+    }
+   ],
+   "icon": "🔁"
+  },
+  {
+   "ref": "a-support",
+   "lang": "ar",
+   "type": "article",
+   "title": "لا أحد يتغير وحده",
+   "stage": 6,
+   "dim": 4,
+   "mins": 3,
+   "date": "2026-11-05",
+   "summary": "وجود شخص يعرف هدفك ويسأل عنه يجعل الاستمرار أسهل. اختر داعمًا واحدًا هذا الأسبوع.",
+   "sections": [
+    {
+     "h": "من تختار؟",
+     "p": "شخص يشجعك دون أن يحكم عليك، ويمكنك التواصل معه بسهولة."
+    },
+    {
+     "h": "ماذا تطلب؟",
+     "p": "طلب محدد: «اسألني كل جمعة هل التزمت بالمشي؟»."
+    }
+   ],
+   "icon": "🤝"
+  },
+  {
+   "ref": "a-support",
+   "lang": "en",
+   "type": "article",
+   "title": "Nobody changes alone",
+   "stage": 6,
+   "dim": 4,
+   "mins": 3,
+   "date": "2026-11-05",
+   "summary": "Someone who knows your goal and asks about it makes it easier to keep going. Pick one supporter this week.",
+   "sections": [
+    {
+     "h": "Who to choose?",
+     "p": "Someone who encourages you without judging, and whom you can reach easily."
+    },
+    {
+     "h": "What to ask for?",
+     "p": "A specific request: \"Ask me every Friday whether I kept up my walks.\""
+    }
+   ],
+   "icon": "🤝"
+  },
+  {
+   "ref": "a-intention",
+   "lang": "ar",
+   "type": "article",
+   "title": "النية: كيف يتحول الهدف إلى معنى",
+   "stage": 1,
+   "dim": 5,
+   "mins": 3,
+   "date": "2026-11-01",
+   "summary": "حين يرتبط الهدف بنية صادقة، يصبح الجهد اليومي عبادة وأجرًا، لا مجرد مهمة.",
+   "sections": [
+    {
+     "h": "جدّد النية",
+     "p": "قبل الخطوة اليومية، ذكّر نفسك لماذا تفعلها."
+    },
+    {
+     "h": "الدعاء والتوكل",
+     "p": "ابذل جهدك، ثم اترك النتيجة لله بقلب مطمئن."
+    }
+   ],
+   "icon": "🤲"
+  },
+  {
+   "ref": "a-intention",
+   "lang": "en",
+   "type": "article",
+   "title": "Intention: how a goal becomes meaning",
+   "stage": 1,
+   "dim": 5,
+   "mins": 3,
+   "date": "2026-11-01",
+   "summary": "When a goal is tied to a sincere intention, daily effort becomes worship and reward, not just a task.",
+   "sections": [
+    {
+     "h": "Renew your intention",
+     "p": "Before the daily step, remind yourself why you do it."
+    },
+    {
+     "h": "Du'a and trust",
+     "p": "Do your part, then leave the outcome to God with a settled heart."
+    }
+   ],
+   "icon": "🤲"
+  },
+  {
+   "ref": "a-values",
+   "lang": "ar",
+   "type": "article",
+   "title": "لماذا نؤجل ما نقول إنه مهم؟",
+   "stage": 2,
+   "dim": 2,
+   "mins": 4,
+   "date": "2026-11-12",
+   "summary": "التأجيل المتكرر لهدف مهم قد يعني أن الهدف لا يعبّر عن قيمة حقيقية لديك، أو يتعارض مع قيمة أخرى.",
+   "sections": [
+    {
+     "h": "اسأل «لماذا» ثلاث مرات",
+     "p": "لماذا أريد الترقية؟ لماذا يهمني ذلك؟ تصل غالبًا إلى قيمة مثل الأمان أو النمو."
+    },
+    {
+     "h": "حل التعارض",
+     "p": "إن تعارض الهدف مع قيمة أخرى (كالأسرة)، عدّل الخطة لتحترم القيمتين."
+    }
+   ],
+   "icon": "💎"
+  },
+  {
+   "ref": "a-values",
+   "lang": "en",
+   "type": "article",
+   "title": "Why do we put off what we say matters?",
+   "stage": 2,
+   "dim": 2,
+   "mins": 4,
+   "date": "2026-11-12",
+   "summary": "Repeatedly postponing an important goal may mean it doesn't express a real value of yours, or that it clashes with another one.",
+   "sections": [
+    {
+     "h": "Ask \"why\" three times",
+     "p": "Why do I want the promotion? Why does that matter? You often reach a value like security or growth."
+    },
+    {
+     "h": "Resolve the clash",
+     "p": "If the goal clashes with another value (like family), adjust the plan to respect both."
+    }
+   ],
+   "icon": "💎"
+  },
+  {
+   "ref": "a-learn20",
+   "lang": "ar",
+   "type": "article",
+   "title": "20 دقيقة يوميًا تكفي لتتعلم",
+   "stage": 0,
+   "dim": 6,
+   "mins": 3,
+   "date": "2026-11-18",
+   "summary": "التعلم القليل المنتظم يتراكم أكثر من جلسات طويلة متقطعة.",
+   "sections": [
+    {
+     "h": "موضوع واحد",
+     "p": "اختر مهارة واحدة لثلاثة أشهر بدل خمس مهارات معًا."
+    },
+    {
+     "h": "وقت ثابت",
+     "p": "اربط الـ 20 دقيقة بوقت ثابت، واحفظ ما تتعلمه في «مكتبتي»."
+    }
+   ],
+   "icon": "📚"
+  },
+  {
+   "ref": "a-learn20",
+   "lang": "en",
+   "type": "article",
+   "title": "20 minutes a day is enough to learn",
+   "stage": 0,
+   "dim": 6,
+   "mins": 3,
+   "date": "2026-11-18",
+   "summary": "A little regular learning adds up to more than long, scattered sessions.",
+   "sections": [
+    {
+     "h": "One topic",
+     "p": "Pick one skill for three months instead of five at once."
+    },
+    {
+     "h": "A fixed time",
+     "p": "Tie the 20 minutes to a fixed time, and save what you learn in My Library."
+    }
+   ],
+   "icon": "📚"
+  },
+  {
+   "ref": "a-leisure",
+   "lang": "ar",
+   "type": "article",
+   "title": "الراحة جزء من الخطة",
+   "stage": 5,
+   "dim": 7,
+   "mins": 3,
+   "date": "2026-11-20",
+   "summary": "الترفيه المنتظم ليس هروبًا من الأهداف، بل وقود للاستمرار فيها.",
+   "sections": [
+    {
+     "h": "ضعها في الجدول",
+     "p": "ساعة أسبوعية لهواية تحبها، بنفس جدية أي موعد عمل."
+    },
+    {
+     "h": "بلا ذنب",
+     "p": "الوقت الممتع المخطط له يقلل الإرهاق ويرفع التركيز بقية الأسبوع."
+    }
+   ],
+   "icon": "🎨"
+  },
+  {
+   "ref": "a-leisure",
+   "lang": "en",
+   "type": "article",
+   "title": "Rest is part of the plan",
+   "stage": 5,
+   "dim": 7,
+   "mins": 3,
+   "date": "2026-11-20",
+   "summary": "Regular leisure isn't an escape from your goals; it's fuel for keeping at them.",
+   "sections": [
+    {
+     "h": "Put it in the calendar",
+     "p": "A weekly hour for a hobby you love, taken as seriously as any work meeting."
+    },
+    {
+     "h": "Without guilt",
+     "p": "Planned fun time reduces burnout and lifts focus for the rest of the week."
+    }
+   ],
+   "icon": "🎨"
+  }
+ ]
+}

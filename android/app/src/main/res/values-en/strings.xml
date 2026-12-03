@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="widget_title">Today\'s tasks</string>
+    <string name="widget_empty">No tasks today ✨\nTap to open Life Journey and add steps to your stages</string>
+    <string name="widget_open">Open Life Journey →</string>
+    <string name="widget_check">Done</string>
+    <string name="widget_desc">Track your daily Life Journey tasks and tick them off from your home screen</string>
+</resources>

@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">رحلة الحياة</string>
+    <string name="title_activity_main">رحلة الحياة</string>
+    <string name="package_name">com.rihla.alhayat</string>
+    <string name="custom_url_scheme">com.rihla.alhayat</string>
+    <string name="widget_title">مهام اليوم</string>
+    <string name="widget_empty">لا توجد مهام اليوم ✨\nاضغط لفتح رحلة الحياة وإضافة أنشطة لمراحلك</string>
+    <string name="widget_open">فتح رحلة الحياة ←</string>
+    <string name="widget_check">تم</string>
+    <string name="widget_desc">تابع مهامك اليومية من رحلة الحياة وعلّمها كمنجزة من الشاشة الرئيسية</string>
+</resources>

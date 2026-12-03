@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@drawable/widget_bg"
+    android:padding="12dp">
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="@string/widget_title" android:textColor="#1F4D33" android:textSize="15sp" android:textStyle="bold"/>
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingTop="10dp"
+        android:text="◯  قراءة ١٠ صفحات" android:textColor="#1F2A22" android:textSize="14sp"/>
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingTop="8dp"
+        android:text="◯  مشي ٢٠ دقيقة" android:textColor="#1F2A22" android:textSize="14sp"/>
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingTop="8dp"
+        android:text="✔  تأمل ٥ دقائق" android:textColor="#9AA39A" android:textSize="14sp"/>
+</LinearLayout>
